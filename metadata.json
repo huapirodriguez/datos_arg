@@ -1,0 +1,6 @@
+{
+  "name": "ArgentinaDatos — Explorador de Datos Públicos",
+  "description": "Buscador y panel interactivo de datos abiertos de Argentina: dólares, inflación, riesgo país, plazos fijos, FCI, rendimientos, Congreso y feriados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
